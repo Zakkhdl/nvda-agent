@@ -1,6 +1,6 @@
 # Lune de miel fin décembre : prix réels
 
-*Dernière mise à jour : 01/12/2026 04:38 (heure de Paris).*
+*Dernière mise à jour : 01/12/2026 12:25 (heure de Paris).*
 
 Tous les prix ont été relevés **en direct** sur Kayak, Ryanair.com et Booking.com, pour 2 adultes au départ de Marseille. Ce ne sont pas des estimations. Ils peuvent changer d'une heure à l'autre : vérifie avant de réserver.
 
@@ -81,6 +81,30 @@ Pour ces destinations, les vols seuls coûtent déjà 1 300 à 2 700 € par per
   - **Égypte** : visa à l'arrivée si vous avez un titre de séjour ou un visa Schengen, à confirmer auprès du consulat.
   - **Malte, Portugal, Espagne** : votre titre de séjour français suffit.
 - **Évolution des prix** : Kayak prévoyait une **hausse d'environ 40 €** sur l'Égypte dans les semaines à venir. Réservez vite, de préférence avec annulation gratuite.
+
+### Dernier tour : forfaits et sites de bons plans (mardi 1er décembre au matin)
+
+**Carrefour Voyages : 345 relevés au départ de Marseille, départs du 26 au 28/12.** Les forfaits incluent vol, hôtel et transferts. Ils coûtent **800 à 1 300 € de plus pour deux** que le même hôtel réservé à part avec un vol. Prix par personne, pour 8 jours et 7 nuits :
+
+| Hôtel | Départ | Prix / pers. | Total pour 2 | Même hôtel en direct (ci-dessus) |
+|---|---|---|---|---|
+| [Dreams Beach Resort 5★, Charm el-Cheikh](https://voyages.carrefour.fr/sejour-etranger/sharm-el-sheikh/hotel-dreams-beach-resort?pageType=product&s_pid=749653#ref_dd=27&ref_dmy=12%2F2026&s_aj=0&ref_minMan=7&ref_mmd=7&ref_dpci=MRS&ref_nbpts=1-9) | 27/12 | 1 458 € | 2 916 € | 1 916 € |
+| [Amphoras Aqua 4★ adultes, Charm el-Cheikh](https://voyages.carrefour.fr/sejour-etranger/egypte/hotel-amphoras-aqua-4-adult-only-1?pageType=product&s_pid=708063#ref_dd=27&ref_dmy=12%2F2026&s_aj=0&ref_minMan=7&ref_mmd=7&ref_dpci=MRS&ref_nbpts=1-9), tout compris | 27/12 | 1 305 € | 2 610 € | - |
+| [Lemon & Soul Makadi Garden 3★, Hurghada](https://voyages.carrefour.fr/sejour-etranger/hurghada/hotel-lemon-and-soul-makadi-garden?pageType=product&s_pid=663463#ref_dd=27&ref_dmy=12%2F2026&s_aj=0&ref_minMan=7&ref_mmd=7&ref_dpci=MRS&ref_nbpts=1-9), tout compris (le forfait le moins cher pour l'Égypte) | 27/12 | 1 197 € | 2 394 € | - |
+| Mondi Club Stella Gardens 5★, Hurghada, tout compris | 27/12 | 1 597 € | 3 194 € | - |
+| [Marina Corinthia Beach 4★, Malte](https://voyages.carrefour.fr/sejour-etranger/malte/la-valette/hotel-marina-hotel-corinthia-beach-resort?pageType=product&s_pid=337574#ref_dd=27&ref_dmy=12%2F2026&s_aj=0&ref_minMan=7&ref_mmd=7&ref_dpci=MRS&ref_nbpts=1-9), logement seul | 27/12 | 1 120 € | 2 240 € | 1 095 € (Segond, petit-déj.) |
+| Luna Holiday Complex 3★, Malte, logement seul | 28/12 | 588 € | 1 176 € | - |
+
+**Dealabs** : aucun bon plan actif au départ de Marseille pour la semaine du Nouvel An.
+- L'offre « Égypte Nouvel An Rewaya 5★ » à 1 994 € pour deux partait de Paris et a **expiré le 15 septembre**.
+- Les autres offres Égypte du moment partent de Paris ou de Lyon, à d'autres dates.
+
+**Sites que je n'ai pas pu consulter** :
+- Leclerc Voyages bloque les robots (protection Cloudflare).
+- Lidl Voyages renvoyait une erreur serveur.
+- Voyage Privé et Showroomprivé demandent d'être connecté.
+
+**Conclusion du dernier tour** : rien de moins cher que les combos vol + hôtel ci-dessus. **Réserver vol et hôtel séparément reste nettement plus avantageux.** Un forfait n'a d'intérêt que si vous voulez tout réserver en une fois, avec les transferts inclus.
 
 
 ---
